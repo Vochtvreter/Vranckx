@@ -11,22 +11,39 @@
 
   /* ------------------------------------------------------------------ data */
 
+  /* Career timeline, oldest first. k = kind (see KIND), m = small print under the text. */
   const CAREER = [
-    { y: "1966", type: "mijlpaal", title: "Geboren in Leuven", text: "Ernst Vranckx wordt geboren op 3 april 1966 in Leuven." },
-    { y: "1987", type: "mijlpaal", title: "Jazz Studio Antwerpen", text: "Op zijn 21e kiest hij voluit voor jazz: eerst de Jazz Studio in Antwerpen, daarna het conservatorium in Brussel, waar hij twee jaar later een eerste prijs jazzpiano behaalt." },
-    { y: "1994", type: "prijs", title: "Prix Nicolas Dor", text: "Wint samen met fluitist Stefan Bracaval de Prix Nicolas Dor." },
-    { y: "1996", type: "album", title: "Aquarelle", text: "Debuutalbum met Stefan Bracaval op Lyrae, met gasten Bert Joris, John Ruocco en Chris Joris.", cover: "cover-aquarelle.webp", cat: "Lyrae 9609006" },
-    { y: "1997", type: "samenwerking", title: "Chris Joris Experience", text: "Live opgenomen op Jazz Middelheim en in Stockholm, met zijn eigen song “The Miner’s Tale”, die later wordt opgepikt in de VS en Canada. Het album “Live” verschijnt in 1998 op W.E.R.F.", cat: "W.E.R.F. 012" },
-    { y: "1998", type: "album", title: "A Child’s Blessing", text: "Kwartet-album met de legendarische trompettist Kenny Wheeler, uitgebracht door W.E.R.F.", cover: "cover-a-childs-blessing.webp", cat: "W.E.R.F. 013" },
-    { y: "2000", type: "tournee", title: "Tournee door China", text: "Concertreeks in China met zijn kwintet. Ernst speelt doorheen de jaren in heel Europa, Zuidelijk Afrika en China." },
-    { y: "2001", type: "album", title: "Songs & Dances", text: "Kwintet-album, opgenomen kort na de Chinese tournee, met Laurent Blondiau en Bart Defoort.", cover: "cover-songs-dances.webp", cat: "W.E.R.F. 023" },
-    { y: "2015", type: "samenwerking", title: "Met producer Ralf Kemper", text: "Start van de samenwerking met de Duitse producer Ralf Kemper (Alan Broadbent, Arturo Sandoval, Jimmy Scott) en zijn label Eden River Records." },
-    { y: "2019", type: "samenwerking", title: "Kwartet met Hayden Chisholm", text: "Vormt een kwartet met de Nieuw-Zeelandse saxofonist Hayden Chisholm, David Helm en Kris Duerinckx." },
-    { y: "2020", type: "album", title: "Things As They Are", text: "Trio-album met Paul G. Ulrich en Kris Duerinckx. “Album van de week” bij Jazz in Belgium.", cover: "cover-things-as-they-are.webp", cat: "ERR-DD-06" },
-    { y: "2022", type: "mijlpaal", title: "Opname in Keulen", text: "In mei 2022 neemt het kwartet een nieuw album op in de Riverside Studio’s in Keulen." },
-    { y: "2024", type: "album", title: "Black Is The Colour", text: "Het nieuwste album, met Hayden Chisholm als saxofonist én crooner. Eden River Records.", cover: "cover-black-is-the-colour.webp", cat: "ERR-CD-25" }
+    { y: 1966, k: "mijlpaal", t: "Geboren in Leuven", d: "Ernst Vranckx komt op 3 april 1966 ter wereld in Leuven." },
+    { y: 1990, k: "opleiding", t: "Afgestudeerd aan de Jazzstudio", d: "Rondt de Jazzstudio in Antwerpen af in de klas van Erik Vermeulen, met de hoogste onderscheiding.", m: "Summa cum laude" },
+    { y: 1992, k: "opleiding", t: "Afgestudeerd aan het Conservatorium van Brussel", d: "Behaalt zijn diploma aan het Koninklijk Conservatorium Brussel, bij Eric Legnini.", m: "Magna cum laude" },
+    { y: 1992, k: "prijs", t: "Special Citation for Outstanding Musicianship", d: "De International Association of Jazz Education bekroont hem in Maastricht voor uitzonderlijk muzikantschap.", m: "IAJE · Maastricht" },
+    { y: 1992, k: "onderwijs", t: "Docent aan de Jazzstudio", d: "Terug naar de Jazzstudio in Antwerpen, nu voor de klas: jazzpiano, combo en notenleer." },
+    { y: 1993, k: "onderwijs", t: "Docent in Antwerpen", d: "Geeft jazzpiano aan het Koninklijk Conservatorium Antwerpen." },
+    { y: 1993, k: "onderwijs", t: "Docent in Gent", d: "Doceert jazzpiano, muziektheorie en combo aan het Koninklijk Conservatorium Gent." },
+    { y: 1994, k: "prijs", t: "Prix Nicolas Dor", d: "Wint de prijs samen met fluitist Stefan Bracaval." },
+    { y: 1997, k: "album", t: "Aquarelle", d: "Album van het Ernst Vranckx Quintet, met fluitist Stefan Bracaval.", m: "Lyrae", cover: "cover-aquarelle.webp" },
+    { y: 1997, k: "tournee", t: "Met Chris Joris door Scandinavië", d: "The Chris Joris Experience toert door Denemarken en Zweden." },
+    { y: 1998, k: "album", t: "Live at the Jazz Middelheim and Stockholm 1997", d: "The Chris Joris Experience bundelt de concertopnames van het jaar ervoor. Ernst schrijft mee aan de composities en arrangementen.", m: "W.E.R.F. Records" },
+    { y: 1998, k: "album", t: "A Child’s Blessing", d: "Het Ernst Vranckx Quartet, met de Canadees-Britse trompettist Kenny Wheeler als gast.", m: "W.E.R.F. Records", cover: "cover-a-childs-blessing.webp" },
+    { y: 1998, k: "tournee", t: "Met Chris Joris door Frankrijk en Duitsland", d: "Een tweede tournee met The Chris Joris Experience." },
+    { y: 2000, k: "tournee", t: "Het kwintet in China", d: "Concertreeks van het Ernst Vranckx Quintet in China, met steun van W.E.R.F. Records en het Vlaamse departement Cultuur." },
+    { y: 2001, k: "album", t: "Songs and Dances", d: "Kwintetalbum, opgenomen kort na de terugkeer uit China.", m: "W.E.R.F. Records", cover: "cover-songs-dances.webp" },
+    { y: 2008, k: "onderwijs", t: "Docent aan ART Tienen", d: "Geeft er jazzpiano en combo." },
+    { y: 2011, k: "tournee", t: "East West Connection Big Band", d: "Met de bigband op tournee door Duitsland en Polen." },
+    { y: 2012, k: "tournee", t: "The Leather Jackets", d: "Concerten met The Leather Jackets in Duitsland." },
+    { y: 2013, k: "tournee", t: "Met Shishani Vranckx op tournee", d: "Ernst en Shishani Vranckx spelen samen in Nederland, Polen en Griekenland." },
+    { y: 2013, k: "prijs", t: "Prijs Mooie Noten", d: "Samen met Shishani Vranckx wint hij de Mooie Noten-prijs in Amsterdam.", m: "Amsterdam 2013" },
+    { y: 2013, k: "album", t: "Sessions in Poland", d: "Album van Ernst en Shishani Vranckx.", m: "Datamax Benelux" },
+    { y: 2014, k: "onderwijs", t: "Docent aan de Academie van Zaventem", d: "Doceert jazzpiano, muziektheorie en combo." },
+    { y: 2014, k: "tournee", t: "Van Malawi tot Nederland", d: "Met The Dub Colours en Shishani Vranckx op tournee in Malawi, Namibië, Griekenland en Nederland." },
+    { y: 2014, k: "samenwerking", t: "In de studio met Ralf Kemper", d: "Begin van de samenwerking met producer Ralf Kemper in Düsseldorf." },
+    { y: 2016, k: "prijs", t: "International Big Band Competition", d: "Wint de wedstrijd met de Jazzisfaction Big Band." },
+    { y: 2018, k: "festival", t: "Jazzfestival Tienen", d: "Richt het Jazzfestival Tienen op en blijft het als promotor dragen." },
+    { y: 2020, k: "album", t: "Things As They Are", d: "Het Ernst Vranckx Trio, met Paul G. Ulrich op bas en Kris Duerinckx op drums.", m: "Eden River Records", cover: "cover-things-as-they-are.webp" },
+    { y: 2024, k: "album", t: "Black Is The Colour", d: "Het trio met de Nieuw-Zeelandse saxofonist Hayden Chisholm als gast en crooner.", m: "Eden River Records", cover: "cover-black-is-the-colour.webp" }
   ];
-  const KIND = { album: "Album", mijlpaal: "Mijlpaal", prijs: "Prijs", samenwerking: "Samenwerking", tournee: "Tournee" };
+  const KIND = { mijlpaal: "Mijlpaal", opleiding: "Opleiding", prijs: "Prijs", onderwijs: "Lesgeven", album: "Album", tournee: "Tournee", samenwerking: "Samenwerking", festival: "Festival" };
+  const TL_FILTERS = [["all", "Alles"], ["album", "Albums"], ["prijs", "Prijzen"], ["tournee", "Tournees"], ["onderwijs", "Lesgeven"]];
 
   /* The Dutch bio is here so it shows at once; FR/DE/EN and the press archive load from content.json.
      All of it is word for word from the previous ernstvranckx.be. */
@@ -72,19 +89,6 @@
   ];
   const CLIP = 30;
   const mmss = (s) => Math.floor(s / 60) + ":" + String(Math.floor(s % 60)).padStart(2, "0");
-
-  /* The timeline as a lead sheet in 4/4, one note per career moment:
-     | Dm9 | G13 | Em7  A7♭9 | Dm9  G13  Cmaj9 |   (ii–V, then iii–VI7–ii–V–I in C)
-     Colour marks the albums; the notehead fill is the rhythm (filled = quarter, hollow = half),
-     so every bar adds up to four beats. p = staff position (0 = bottom line E4). */
-  const SCORE = [
-    { p: -1, d: 2 }, { p: 1, d: 1 }, { p: 3, d: 1 },
-    { p: 4, d: 1 }, { p: 6, d: 1 }, { p: 8, d: 2 },
-    { p: 7, d: 1 }, { p: 9, d: 1 }, { p: 4, d: 1, acc: "♭" }, { p: 5, d: 1, acc: "♯" },
-    { p: 7, d: 1 }, { p: 4, d: 1 }, { p: 5, d: 2 }
-  ];
-  const MEASURES = [3, 3, 4, 3];
-  const CHORDS = [[0, "Dm", "9"], [3, "G", "13"], [6, "Em", "7"], [8, "A", "7♭9"], [10, "Dm", "9"], [11, "G", "13"], [12, "C", "maj9"]];
 
   /* Voicing separators: a two-octave keyboard (C3–B4) playing rootless jazz voicings while you scroll past. */
   const WHITE_MIDI = [48, 50, 52, 53, 55, 57, 59, 60, 62, 64, 65, 67, 69, 71];
@@ -151,75 +155,58 @@
 
   /* ------------------------------------------------------------- timeline */
 
-  const LAYOUT = (() => {
-    const GAP = 0.8, xs = [], bars = []; let u = 0, n = 0;
-    MEASURES.forEach((len, m) => {
-      for (let k = 0; k < len; k++, n++) { xs.push(u + 0.5); u += SCORE[n].d === 2 ? 1.5 : 1; }
-      if (m < MEASURES.length - 1) { bars.push(u + GAP / 2); u += GAP; }
-    });
-    const pct = (v) => (v / u * 100).toFixed(3) + "%";
-    return { x: xs.map(pct), bars: bars.map(pct) };
-  })();
-
-  $("#tl-stack").innerHTML = CAREER.map((e) =>
-    '<div class="tl-card" aria-hidden="true"><div class="tl-year">' + e.y + "</div><div>" +
-    '<span class="tl-type' + (e.type === "album" ? " album" : "") + '">' + KIND[e.type] + " · " + e.y + "</span>" +
-    '<div class="tl-title">' + esc(e.title) + '</div><p class="tl-text">' + esc(e.text) + "</p>" +
-    (e.cat ? '<div class="tl-cat">' + esc(e.cat) + "</div>" : "") + '</div><div class="tl-media">' +
-    (e.cover ? '<img src="' + IMG + e.cover + '" alt="Hoes ' + esc(e.title) + '" loading="lazy">'
-      : '<div class="ph" aria-hidden="true"><svg viewBox="0 0 38 32"><ellipse cx="7" cy="27" rx="6.3" ry="4.5" transform="rotate(-22 7 27)"/><ellipse cx="29" cy="23" rx="6.3" ry="4.5" transform="rotate(-22 29 23)"/><rect x="11.4" y="5" width="2" height="22"/><rect x="33.4" y="1" width="2" height="22"/><path d="M11.4 5 35.4 1v5l-24 4z"/></svg></div>') +
-    "</div></div>"
+  /* A vertical staff: one notehead per moment, a bar line per year. The line fills up as you scroll
+     and every note it passes lights up. */
+  const years = [];
+  CAREER.forEach((e) => { const last = years[years.length - 1]; if (last && last.y === e.y) last.evs.push(e); else years.push({ y: e.y, evs: [e] }); });
+  $("#tl-list").innerHTML = years.map((g) =>
+    '<li class="tl-yr"><h3 class="tl-y">' + g.y + '</h3><ul class="tl-evs">' +
+    g.evs.map((e) =>
+      '<li class="tl-ev k-' + e.k + '" data-k="' + e.k + '"><span class="tl-hd" aria-hidden="true"></span><div>' +
+      '<span class="tl-type">' + KIND[e.k] + "</span><h4>" + esc(e.t) + "</h4><p>" + esc(e.d) + "</p>" +
+      (e.m ? '<span class="tl-meta">' + esc(e.m) + "</span>" : "") + "</div>" +
+      (e.cover ? '<img src="' + IMG + e.cover + '" alt="Hoes ' + esc(e.t) + '" width="96" height="96" loading="lazy">' : "") + "</li>"
+    ).join("") + "</ul></li>"
   ).join("");
+  $("#tl-filter").innerHTML = TL_FILTERS.map(([k, label]) =>
+    '<button type="button" data-k="' + k + '" aria-pressed="' + (k === "all") + '">' + label +
+    "<small>" + (k === "all" ? CAREER.length : CAREER.filter((e) => e.k === k).length) + "</small></button>").join("");
 
-  $("#score-notes").innerHTML =
-    '<span class="playhead" aria-hidden="true"></span>' +
-    LAYOUT.bars.map((x) => '<span class="barline" style="left:' + x + '" aria-hidden="true"></span>').join("") +
-    '<span class="endbar" aria-hidden="true"></span>' +
-    CHORDS.map(([i, root, ext]) => '<span class="chord" style="left:' + LAYOUT.x[i] + '" aria-hidden="true">' + root + "<sup>" + ext + "</sup></span>").join("") +
-    SCORE.map(({ p, d, acc }, i) => {
-      const e = CAREER[i], y = 174 - p * 8, up = p < 4;
-      const stem = up ? "left:calc(50% + 7.5px);top:" + (y - 51) + "px" : "left:calc(50% - 9.5px);top:" + y + "px";
-      return '<button type="button" class="sn ' + (d === 2 ? "h" : "q") + (e.type === "album" ? " album" : "") + '" style="left:' + LAYOUT.x[i] + '" data-i="' + i +
-        '" aria-label="' + e.y + ": " + esc(e.title) + '" aria-pressed="false">' +
-        '<span class="acc" style="top:' + y + 'px" aria-hidden="true">' + (acc || "") + "</span>" +
-        '<span class="hd" style="top:' + y + 'px"></span><span class="st" style="' + stem + '"></span><span class="yr">' + e.y + "</span></button>";
-    }).join("");
-
-  const cards = $$(".tl-card"), notes = $$(".sn"), playhead = $(".playhead"), score = $("#score"), scoreScroll = $("#score-scroll");
-  let cur = -1;
-  function select(i) {
-    cur = (i + CAREER.length) % CAREER.length;
-    cards.forEach((c, j) => { c.classList.toggle("on", j === cur); c.setAttribute("aria-hidden", String(j !== cur)); });
-    notes.forEach((n, j) => { n.classList.toggle("on", j === cur); n.setAttribute("aria-pressed", String(j === cur)); });
-    playhead.style.left = LAYOUT.x[cur];
-    const key = notes[cur];
-    if (scoreScroll.scrollWidth > scoreScroll.clientWidth) scoreScroll.scrollTo({ left: key.offsetLeft - scoreScroll.clientWidth / 2 + key.offsetWidth / 2, behavior: "smooth" });
+  const tlTrack = $("#tl-track"), tlFill = $(".tl-fill", tlTrack), tlEvs = $$(".tl-ev", tlTrack), tlYrs = $$(".tl-yr", tlTrack);
+  let tlTops = [];
+  const tlLit = [];
+  function measureTimeline() {
+    /* offsetTop ignores the reveal transform, so these are the resting positions of the noteheads */
+    tlTops = tlEvs.map((ev) => ev.hidden ? Infinity : ev.parentNode.parentNode.offsetTop + ev.offsetTop + 14);
   }
-  select(CAREER.length - 1);
-
-  /* The score plays itself while it is on screen. Clicking a note holds it there;
-     once the score has left the screen completely, it plays on again when it comes back. */
-  let autoTimer = null, held = false, autoStarted = false;
-  function startAuto() {
-    if (autoTimer || held || reduce) return;
-    if (!autoStarted) { autoStarted = true; select(0); }
-    score.classList.add("auto");
-    autoTimer = setInterval(() => select(cur + 1), 2200);
+  function scrollTimeline(H) {
+    const r = tlTrack.getBoundingClientRect();
+    if (r.bottom < -H || r.top > 2 * H) return;
+    const line = H * 0.6 - r.top;
+    tlFill.style.transform = "scaleY(" + Math.min(1, Math.max(0, line / r.height)).toFixed(4) + ")";
+    tlEvs.forEach((ev, i) => { const on = tlTops[i] <= line; if (tlLit[i] !== on) { tlLit[i] = on; ev.classList.toggle("lit", on); } });
   }
-  function pauseAuto() { clearInterval(autoTimer); autoTimer = null; score.classList.remove("auto"); }
-  function hold() { held = true; pauseAuto(); }
-  notes.forEach((n) => n.addEventListener("click", () => { hold(); select(+n.dataset.i); }));
-  score.addEventListener("pointerdown", hold);
-  score.addEventListener("keydown", (ev) => {
-    if (ev.key === "ArrowRight") { hold(); select(cur + 1); ev.preventDefault(); }
-    if (ev.key === "ArrowLeft") { hold(); select(cur - 1); ev.preventDefault(); }
+  $("#tl-filter").addEventListener("click", (ev) => {
+    const b = ev.target.closest("button");
+    if (!b) return;
+    const k = b.dataset.k;
+    $$("#tl-filter button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    tlEvs.forEach((e) => { e.hidden = k !== "all" && e.dataset.k !== k; });
+    tlYrs.forEach((y) => { y.hidden = $$(".tl-ev", y).every((e) => e.hidden); });
+    measureTimeline();
+    onScroll();
   });
-  if ("IntersectionObserver" in window) {
-    new IntersectionObserver((entries) => entries.forEach((en) => {
-      if (!en.isIntersecting) held = false;
-      if (en.isIntersecting && en.intersectionRatio >= 0.5) startAuto(); else pauseAuto();
-    }), { threshold: [0, 0.5, 1] }).observe(score);
+  if ("IntersectionObserver" in window && !reduce) {
+    tlTrack.classList.add("tl-anim");
+    const io = new IntersectionObserver((entries) => entries.forEach((en) => {
+      if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+    }), { rootMargin: "0px 0px -8% 0px", threshold: 0.1 });
+    tlEvs.forEach((ev) => io.observe(ev));
   }
+  measureTimeline();
+  window.addEventListener("resize", measureTimeline);
+  window.addEventListener("load", () => { measureTimeline(); onScroll(); });
+  if (document.fonts) document.fonts.ready.then(() => { measureTimeline(); onScroll(); });
 
   /* ------------------------------------------------- voicing separators */
 
@@ -373,6 +360,7 @@
       /* each voicing separator moves to its next chord as it passes the middle of the screen */
       seps.forEach((s) => { const n = s.seq.length; setVoicing(s, Math.min(n - 1, Math.max(0, Math.floor((prog(s.el) - 0.25) / 0.5 * n)))); });
     }
+    scrollTimeline(H);
     const r = player.getBoundingClientRect(), vis = r.bottom > 0 && r.top < H;
     if (vis !== playerVisible) { playerVisible = vis; updatePlayer(); }
     document.documentElement.toggleAttribute("data-scrolled", sy > 60);

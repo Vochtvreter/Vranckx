@@ -10,7 +10,7 @@ index.html             the page
 assets/css/site.css    styles
 assets/js/site.js      timeline, voicing separators, preview player, press archive, bio languages
 assets/data/content.json   bios (NL/FR/DE/EN) and the full press archive
-assets/fonts/          self-hosted Cormorant Garamond, Manrope and a Noto Music subset (clef, ♭, ♯)
+assets/fonts/          self-hosted Cormorant Garamond, Manrope and a Noto Music subset (the timeline clef)
 assets/img/            photos, album covers, Apple Music badge, share image
 ```
 
@@ -22,9 +22,10 @@ To preview locally: `python3 -m http.server` in this folder, then open http://lo
   album with Apple's public catalogue (`itunes.apple.com/lookup`, JSONP) and plays each track's `previewUrl`.
   The official "Beluister op Apple Music" badge links to the album, as Apple's guidelines ask. If a preview
   can't be loaded, the album opens on Apple Music instead.
-- **Timeline:** a jazz lead sheet in 4/4 (Dm9 | G13 | Em7 A7♭9 | Dm9 G13 Cmaj9), one note per career
-  moment. It plays by itself while on screen, holds on a clicked note, and plays on again after it has
-  left the screen.
+- **Timeline:** a vertical staff, read top to bottom: a treble clef at the top, a bar line per year, one notehead
+  per moment (amber for albums and prizes) and a closing double bar. The line fills up as you scroll and lights
+  every note it passes; the years stay in view on wide screens. Chips filter on albums, prizes, tours and teaching.
+  The entries are the `CAREER` list in `site.js`.
 - **Voicing separators:** small keyboards that play rootless jazz voicings as you scroll past.
 - **Bio languages:** NL/FR/DE/EN at the top switch the biography; the rest of the page is Dutch.
 
