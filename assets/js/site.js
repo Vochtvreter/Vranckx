@@ -71,7 +71,7 @@
     { title: "A Child’s Blessing", year: "1998", cat: "W.E.R.F. 013", band: "Ernst Vranckx Quartet feat. Kenny Wheeler", cover: "cover-a-childs-blessing.webp",
       credits: ["Kenny Wheeler / flugelhorn", "Bart Defoort / saxen", "Ernst Vranckx / piano & compositie", "Stefan Lievestro / bas", "Hans Van Oosterhout / drums"],
       listen: "https://music.apple.com/be/album/a-childs-blessing/1513079355" },
-    { title: "Aquarelle", year: "1996", cat: "Lyrae 9609006", band: "Ernst Vranckx & Stefan Bracaval", cover: "cover-aquarelle.webp",
+    { title: "Aquarelle", year: "1997", cat: "Lyrae 9609006", band: "Ernst Vranckx Quintet", cover: "cover-aquarelle.webp",
       credits: ["Stefan Bracaval / fluit & compositie", "Ernst Vranckx / piano & compositie", "Stefan Lievestro / bas", "Herman Pardon / drums", "Gasten: Bert Joris / flugelhorn, John Ruocco / basclarinet, Chris Joris / percussie"],
       buy: "https://www.paypal.com/cgi-bin/webscr?business=ernst.vranckx%40hotmail.com&cmd=_xclick&amount=15.00&item_name=Ernst+Vranckx+&currency_code=EUR", price: "15" }
   ];
